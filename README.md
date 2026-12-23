@@ -1,29 +1,36 @@
-## Olá, meu nome é <strong>Matheus Alves Freitas</strong>
+# Olá, eu sou o Matheus
 
-Hi, my name is Matheus Alves Freitas 
+Desenvolvedor backend no Mercado Livre. Trabalho com Go no data-out do Open Finance do Mercado Pago.
 
-> cargo atual: Software Developer, trabalhando atualmente no Mercado Livre
+*Backend developer at Mercado Libre, working with Go on Mercado Pago's Open Finance data-out.*
 
-> current position: Software Developer, currently working at Mercado Libre
+## Projetos pessoais | Personal projects
 
-Projeto pessoal | Personal project: RadLog
+### [RadLog](https://github.com/matheusAFreitas/radlog)
 
-🔭 Projeto atual | Current project: MercadoPago - OpenFinance Data-out (Software Developer)
+App para registrar radiação ionizante com o contador Geiger GQ GMC-800 e o dosímetro Radiacode 102: leituras ao vivo, dose, alertas, espectros e relatórios em PDF. Windows, Linux e Android.
 
-Projetos em que já atuei | projects I've worked on:
-- FCamara - OpenFinance | OpenInsurance (nov/2022 | mar/2024) (Junior back-end developer)
-- FCamara - Orange Juice App (nov/2021 | nov/2022) (Trainee full-stack developer)
+*App that logs ionizing radiation from the GQ GMC-800 Geiger counter and the Radiacode 102 dosimeter: live readings, dose, alerts, spectra and PDF reports. Windows, Linux and Android.*
 
-----
+### [glitchyPixel](https://github.com/matheusAFreitas/glitchyPixel)
 
-## 🚀 Skills
+Editor de fotos feito só para glitch, com o visual de câmera circuit-bent. Abre CR3, PNG, JPEG e WebP, trabalha em camadas e exporta na resolução total. Windows.
 
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png" alt="Typescript"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" alt="Nodejs"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/angular/angular.png" alt="Angular"/></code>
-<code><img height="32" src="https://avatars.githubusercontent.com/u/28507035?s=200&v=4" alt="NestJS"/></code>
-<code><img height="32" src="https://avatars.githubusercontent.com/u/5658226?s=200&v=4" alt="ExpressJS"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/postgresql/postgresql.png" alt="PostegreSQL"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png" alt="MongoDB"/></code>
+*Photo editor made only for glitch, with the look of a circuit-bent camera. Opens CR3, PNG, JPEG and WebP, works in layers and exports at full resolution. Windows.*
 
-----
+## Experiência | Experience
+
+- **Mercado Livre**: Software Developer, Open Finance data-out (atual | current)
+- **FCamara**: Junior Back-end Developer, Open Finance e Open Insurance (nov/2022 a mar/2024)
+- **FCamara**: Trainee Full-stack Developer, Orange Juice App (nov/2021 a nov/2022)
+
+## Tecnologias | Tech
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
